@@ -1,0 +1,63 @@
+name: My TV works / does not work
+description: Tell us how Remotey behaves on your TV. This is how Beta brands get confirmed.
+title: "TV report: "
+labels: [tv-report]
+body:
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - It works
+        - It partly works
+        - It does not work
+    validations:
+      required: true
+  - type: dropdown
+    id: brand
+    attributes:
+      label: TV brand
+      options:
+        - Roku
+        - Fire TV
+        - Google TV or Android TV
+        - Samsung
+        - LG
+        - Another brand
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: TV model, year and software version
+      description: Usually under Settings > About on the TV.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Remotey version
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked
+      options:
+        - label: Remotey found the TV by itself
+        - label: Pairing
+        - label: Arrows, OK, Back and Home
+        - label: Volume and mute
+        - label: Power off
+        - label: Switching on from the phone
+        - label: Typing
+        - label: Opening apps
+  - type: textarea
+    id: notes
+    attributes:
+      label: What happened
+      description: Anything that failed or behaved oddly. No personal details or tokens.

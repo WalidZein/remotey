@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keys_numbers">Numbers</string>
+    <string name="keys_colors">Color buttons</string>
+    <string name="keys_inputs">Inputs</string>
+    <string name="keys_channels">Channels</string>
+    <string name="keys_other">Other</string>
+
+    <!-- What each key is called. Screen readers say these aloud. -->
+    <string name="key_power">Power</string>
+    <string name="key_up">Up</string>
+    <string name="key_down">Down</string>
+    <string name="key_left">Left</string>
+    <string name="key_right">Right</string>
+    <string name="key_select">OK</string>
+    <string name="key_back">Back</string>
+    <string name="key_home">Home</string>
+    <string name="key_menu">Menu</string>
+    <string name="key_exit">Exit</string>
+    <string name="key_options">Options</string>
+    <string name="key_info">Info</string>
+    <string name="key_guide">TV guide</string>
+    <string name="key_guide_short">Guide</string>
+    <string name="key_search">Search</string>
+    <string name="key_settings">TV settings</string>
+    <string name="key_input">Change input</string>
+    <string name="key_input_short">Input</string>
+    <string name="key_hdmi_1">HDMI 1</string>
+    <string name="key_hdmi_2">HDMI 2</string>
+    <string name="key_hdmi_3">HDMI 3</string>
+    <string name="key_hdmi_4">HDMI 4</string>
+    <string name="key_tuner">Live TV</string>
+    <string name="key_replay_short">Replay</string>
+    <string name="key_replay">Instant replay</string>
+    <string name="key_rewind">Rewind</string>
+    <string name="key_play_pause">Play or pause</string>
+    <string name="key_fast_forward">Fast forward</string>
+    <string name="key_previous">Previous</string>
+    <string name="key_next">Next</string>
+    <string name="key_stop">Stop</string>
+    <string name="key_volume_up">Volume up</string>
+    <string name="key_volume_down">Volume down</string>
+    <string name="key_mute">Mute</string>
+    <string name="key_channel_up">Channel up</string>
+    <string name="key_channel_down">Channel down</string>
+    <string name="key_0" translatable="false">0</string>
+    <string name="key_1" translatable="false">1</string>
+    <string name="key_2" translatable="false">2</string>
+    <string name="key_3" translatable="false">3</string>
+    <string name="key_4" translatable="false">4</string>
+    <string name="key_5" translatable="false">5</string>
+    <string name="key_6" translatable="false">6</string>
+    <string name="key_7" translatable="false">7</string>
+    <string name="key_8" translatable="false">8</string>
+    <string name="key_9" translatable="false">9</string>
+    <string name="key_red">Red</string>
+    <string name="key_green">Green</string>
+    <string name="key_yellow">Yellow</string>
+    <string name="key_blue">Blue</string>
+    <string name="key_backspace">Delete</string>
+    <string name="key_enter">Enter</string>
+</resources>

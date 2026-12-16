@@ -1,0 +1,31 @@
+Remotey turns your phone into a remote for the TV on your home Wi-Fi.
+
+Open it and it looks for your TV. Pick it, pair it once if the TV asks, and use it.
+
+WHAT IT DOES
+• Finds compatible TVs on your Wi-Fi by itself, or connects to an IP address you enter
+• Shows a remote laid out for your TV
+• Types on the TV with your phone's keyboard, on TVs that support it
+• Changes the TV's volume with your phone's volume buttons
+• Offers a swipe pad as well as arrow buttons
+• Opens apps, with your favorites on the remote
+• Dark and light appearance
+
+COMPATIBLE TVS
+• Roku TVs and players
+• Amazon Fire TV
+• Google TV and Android TV (Beta)
+• Samsung smart TVs from 2016 (Beta)
+• LG webOS TVs (Beta)
+
+Beta means nobody has yet confirmed it on a real TV of that kind. If you try one, please tell us how it went.
+
+What works can differ between TV models. Your phone and TV must be on the same network.
+
+PRIVACY
+Today there are no ads, no tracking and no account. Remotey does not use the internet: it talks to your TV over your own network. Your saved TVs stay on your phone.
+
+OPEN SOURCE
+Remotey is licensed under the GPL-3.0. The code and the issue tracker are at https://github.com/WalidZein/remotey
+
+Remotey is an independent app. It is not affiliated with, sponsored or endorsed by any TV maker. Roku, Amazon, Fire TV, Google TV, Android TV, Samsung, LG, webOS and other names are trademarks of their owners and are used only to describe compatibility.

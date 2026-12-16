@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="googletv_help_1">Check that the TV is on and on the same Wi-Fi as your phone.</string>
+    <string name="googletv_help_2">If the TV asks for a code every time, open Settings &gt; Apps on the TV, show system apps, choose Android TV Remote Service and clear its storage. Then restart the TV and pair again.</string>
+    <string name="googletv_help_3">Some TVs, such as TCL, cannot be reached once switched off. On the TV, open Settings &gt; System &gt; Power and energy and turn on Screenless service.</string>
+</resources>

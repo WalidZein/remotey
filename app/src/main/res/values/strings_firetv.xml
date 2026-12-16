@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firetv_help_1">Check that the Fire TV is on and connected to the same Wi-Fi as your phone.</string>
+    <string name="firetv_help_2">Press Home on the Fire TV remote to wake it up, then try again.</string>
+    <string name="firetv_help_3">To check the address, open Settings &gt; My Fire TV &gt; About &gt; Network on the Fire TV.</string>
+</resources>

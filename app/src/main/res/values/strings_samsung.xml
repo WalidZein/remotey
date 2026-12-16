@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="samsung_help_1">Check that the TV is on and on the same Wi-Fi as your phone.</string>
+    <string name="samsung_denied_1">On the TV, open Settings &gt; General &gt; External Device Manager. On TVs from 2023 or later, start from Settings &gt; All Settings &gt; Connection.</string>
+    <string name="samsung_denied_2">Choose Device Connection Manager, then Device List.</string>
+    <string name="samsung_denied_3">Select Remotey and allow it. Then tap “Try again” here.</string>
+    <string name="samsung_help_3">To turn the TV on from your phone, open Settings &gt; General &gt; Network &gt; Expert Settings on the TV and turn on Power On with Mobile. On 2023 and newer TVs, start from Settings &gt; All Settings &gt; Connection.</string>
+</resources>

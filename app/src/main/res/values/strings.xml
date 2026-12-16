@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Remotey</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Let\'s find your TV</string>
+    <string name="welcome_body">Turn your TV on, and make sure your phone is on the same Wi-Fi.</string>
+    <string name="find_my_tv">Find my TV</string>
+    <string name="welcome_promise">Free. No ads. No account. Nothing leaves your home.</string>
+
+    <!-- List of TVs -->
+    <string name="choose_tv">Your TVs</string>
+    <string name="tap_to_open">Tap one to open its remote.</string>
+    <string name="searching_short">Looking for TVs…</string>
+    <string name="no_wifi_short">Connect to Wi-Fi to use your TVs.</string>
+    <string name="new_tag">New</string>
+    <string name="not_found_now">%1$s · Not found right now</string>
+    <string name="brand_beta">%1$s · Beta</string>
+    <string name="tv_options">Options for this TV</string>
+    <string name="rename">Rename</string>
+    <string name="rename_title">Rename this TV</string>
+    <string name="rename_label">Name</string>
+    <string name="forget">Forget this TV</string>
+    <string name="forget_title">Forget %1$s?</string>
+    <string name="forget_body">Its name and app shortcuts are removed. If the TV is on, it will show up here again as new.</string>
+    <string name="forget_confirm">Forget</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+
+    <string name="searching_title">Looking for your TV…</string>
+    <string name="searching_body">This usually takes a few seconds.</string>
+    <string name="none_found_title">No TVs found yet</string>
+    <string name="none_found_body">Make sure the TV is on and using the same Wi-Fi as your phone.</string>
+    <string name="search_again">Search again</string>
+    <string name="get_help_finding">Get help</string>
+    <string name="no_wifi_title">You\'re not on Wi-Fi</string>
+    <string name="open_wifi_settings">Open Wi-Fi settings</string>
+    <string name="no_wifi_body">Connect your phone to the same Wi-Fi as your TV and we\'ll start looking.</string>
+
+    <string name="cant_find_tv">Can\'t find your TV?</string>
+    <string name="find_help_1">Turn the TV on and wait until its home screen appears.</string>
+    <string name="find_help_2">Check that the phone and the TV use the same Wi-Fi. Guest Wi-Fi often keeps devices apart.</string>
+    <string name="find_help_3">If you use a VPN on your phone, switch it off for a moment.</string>
+    <string name="use_address">Enter the TV\'s address instead</string>
+    <string name="address_title">Enter your TV\'s IP address</string>
+    <string name="address_hint">Look for “IP address” in the TV\'s network settings.</string>
+    <string name="address_label">IP address</string>
+    <string name="address_example" translatable="false">192.168.1.20</string>
+    <string name="address_looking">Looking…</string>
+    <string name="address_nothing_there">We couldn\'t find a supported TV at that address.</string>
+    <string name="address_invalid">An address looks like 192.168.1.20</string>
+    <string name="connect">Connect</string>
+
+    <!-- Remote -->
+    <string name="change_tv">Switch TV</string>
+    <string name="connecting">Connecting…</string>
+    <string name="turning_on">Turning on…</string>
+    <string name="pairing">Pairing</string>
+    <string name="not_connected">Not connected</string>
+    <string name="ok">OK</string>
+    <string name="use_arrows">Use arrow buttons</string>
+    <string name="use_swipe_pad">Use swipe pad</string>
+    <string name="swipe_pad_description">Swipe pad. Swipe to move, tap for OK.</string>
+    <string name="swipe_short">Swipe</string>
+    <string name="arrows_short">Arrows</string>
+    <string name="more_short">More</string>
+    <string name="swipe_pad_hint">Swipe to move · Tap for OK</string>
+    <string name="more_keys">More buttons</string>
+    <string name="volume_short">VOL</string>
+    <string name="channel_short">CH</string>
+
+    <string name="type_on_tv">Type on the TV</string>
+    <string name="type_on_tv_hint">Pick a text box on the TV, then type here. Every letter shows up on the TV right away.</string>
+    <string name="type_placeholder">Type here</string>
+    <string name="close_keyboard">Close keyboard</string>
+
+    <string name="apps">Apps</string>
+    <string name="apps_hint">Tap to open. Star the ones you want on your remote.</string>
+    <string name="choose_favorites">Choose your favorite apps</string>
+    <string name="all_apps">All apps</string>
+    <string name="open_app">Open %1$s</string>
+    <string name="add_shortcut">Add %1$s to the remote</string>
+    <string name="remove_shortcut">Remove %1$s from the remote</string>
+
+    <!-- Pairing -->
+    <string name="app_did_not_open">The TV couldn\'t open %1$s. It may not be installed.</string>
+    <string name="enter_code_title">Enter the code shown on your TV</string>
+    <string name="enter_code_body">Type it here on your phone. You only need to do this once.</string>
+    <plurals name="enter_code_label">
+        <item quantity="one">Code, %1$d character</item>
+        <item quantity="other">Code, %1$d characters</item>
+    </plurals>
+    <string name="checking_code">Checking…</string>
+    <string name="wrong_code">That code didn\'t match. Try the one on the TV now.</string>
+    <string name="new_code">Show a new code</string>
+    <string name="approve_title">Look at your TV</string>
+    <string name="approve_body">Choose “Allow” with your %1$s remote. You only need to do this once.</string>
+
+    <!-- Problems -->
+    <string name="problem_unreachable">Can\'t reach %1$s</string>
+    <string name="problem_lost">Lost touch with %1$s</string>
+    <string name="problem_off">%1$s is off</string>
+    <string name="problem_off_body">Turn it on to keep using this remote.</string>
+    <string name="problem_offline_body">The remote comes back as soon as your phone is on the same Wi-Fi as %1$s.</string>
+    <string name="problem_changed">Is this still %1$s?</string>
+    <string name="problem_changed_body">The TV\'s security details have changed. That is normal after a reset. If nobody reset it, check that you\'re on your own Wi-Fi.</string>
+    <string name="pair_again">Pair again</string>
+    <string name="problem_disabled">%1$s isn\'t accepting phone remotes</string>
+    <string name="problem_rejected">Connection declined</string>
+    <string name="problem_rejected_body">The request was declined on the TV. Try again and choose “Allow”.</string>
+    <string name="problem_remembered_body">%1$s turned down this phone and remembers that. You can allow it in the TV\'s settings:</string>
+    <string name="problem_timed_out">%1$s is still waiting</string>
+    <string name="problem_timed_out_body">Nobody answered the message on the TV in time. Try again when you\'re in front of it.</string>
+    <string name="problem_unsupported">%1$s isn\'t supported</string>
+    <string name="problem_unsupported_body">We found the TV, but it doesn\'t offer a way for phone remotes to connect.</string>
+    <string name="turn_on_tv">Turn on the TV</string>
+    <string name="try_again">Try again</string>
+    <string name="choose_another_tv">Choose another TV</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="setting_volume">Phone volume buttons</string>
+    <string name="setting_volume_body">Change the TV\'s volume while a remote is open.</string>
+    <string name="setting_haptics">Vibrate on press</string>
+    <string name="setting_haptics_body">Feel each button without looking down.</string>
+    <string name="setting_theme">Appearance</string>
+    <string name="theme_system">Match phone</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="about_source">Open source</string>
+    <string name="about_source_body">See the code or help make it better.</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_body">No tracking. Remotey only talks to your TV.</string>
+    <string name="about_problem">Report a problem</string>
+    <string name="about_problem_body">Tell us what went wrong on GitHub.</string>
+    <string name="about_version">Remotey %1$s</string>
+    <string name="about_trademarks">Remotey is an independent app. It is not made or endorsed by any TV maker, and all brand names belong to their owners.</string>
+</resources>

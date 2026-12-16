@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Remotey does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Leave out personal details, pairing tokens and public IP addresses.
+  - type: dropdown
+    id: brand
+    attributes:
+      label: TV brand
+      options:
+        - Roku
+        - Fire TV
+        - Google TV or Android TV
+        - Samsung
+        - LG
+        - Not about one TV
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: TV model and software version
+      description: Usually under Settings > About on the TV.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 15
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Remotey version
+      description: Shown at the bottom of Settings in the app.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and the steps to make it happen again

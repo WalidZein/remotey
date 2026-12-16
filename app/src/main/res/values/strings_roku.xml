@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="roku_help_1">Check that your Roku is on and on the same Wi-Fi as your phone.</string>
+    <string name="roku_help_2">On the Roku, open Settings &gt; System &gt; Advanced system settings &gt; Control by mobile apps, and choose Enabled. Older Rokus call it Network access &gt; Default.</string>
+    <string name="roku_help_3">To switch a Roku TV on from your phone, turn on Settings &gt; System &gt; Power &gt; Fast TV Start.</string>
+</resources>

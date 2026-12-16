@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lg_help_1">Check that the TV is on and on the same Wi-Fi as your phone.</string>
+    <string name="lg_help_2">On the TV, open Settings &gt; All Settings &gt; Network and turn on LG Connect Apps. On newer TVs it is in General &gt; External Devices.</string>
+    <string name="lg_help_3">To switch the TV on from your phone, also turn on Mobile TV On (TV On With Mobile on newer TVs) in General.</string>
+</resources>

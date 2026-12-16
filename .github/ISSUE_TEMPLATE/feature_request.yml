@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest something Remotey should do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+  - type: input
+    id: brand
+    attributes:
+      label: TV brand and model, if it matters
