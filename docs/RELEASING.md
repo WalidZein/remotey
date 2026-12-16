@@ -95,7 +95,7 @@ Without that work, Remotey finds and controls nothing.
 | --- | --- |
 | Privacy policy | `https://github.com/WalidZein/remotey/blob/main/PRIVACY.md` (the repository must be public) |
 | Ads | No ads |
-| App access | All functionality is available without an account. Tell reviewers that the app needs a supported TV on the same Wi-Fi, and consider linking a short video of it working |
+| Sign in details (was App access) | Yes, restricted: Google counts pairing codes and actions on another device. No username or password. Say that the app needs a supported TV on the same Wi-Fi, and how each brand pairs |
 | Target audience | 13 and over. Choosing younger ages brings in the Families policy |
 | Government, financial, health, news | None of these |
 

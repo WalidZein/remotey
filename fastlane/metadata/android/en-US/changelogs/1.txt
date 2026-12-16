@@ -1,1 +1,1 @@
-First release. Remote control for Roku, with Beta support for Fire TV, Google TV, Android TV, Samsung and LG.
+First release. Remote control for Roku and Fire TV, with Beta support for Google TV, Android TV, Samsung and LG.
