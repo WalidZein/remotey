@@ -121,8 +121,8 @@ lowest rating (Everyone / PEGI 3). It controls a TV but does not supply or show 
 
 ### Store listing
 
-Text is in `fastlane/metadata/android/en-US/`. You also need a 512x512 icon, a 1024x500 feature
-graphic and at least two phone screenshots. Category: Tools. Do not add ranking or price claims, or
+Text is in `fastlane/metadata/android/en-US/`. The icon, feature graphic and phone
+screenshots are in its `images/` folder. Category: Tools. Do not add ranking or price claims, or
 lists of brand names beyond the factual compatibility statement and its disclaimer
 ([Metadata policy](https://support.google.com/googleplay/android-developer/answer/9898842)).
 Do not use TV makers' logos.
